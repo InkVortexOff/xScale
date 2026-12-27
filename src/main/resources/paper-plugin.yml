@@ -1,0 +1,11 @@
+name: xScale
+version: 1.2.0
+main: ru.yourname.xscale.XScale
+api-version: '1.21'
+author: InkVortexOff
+description: Плагин для изменения размера игрока в обход компилятора через Reflection API.
+commands:
+  scale:
+    description: Изменить размер игрока или перезагрузить конфиг
+    permission: xscale.use
+    usage: /scale <0.1 - 1000 / reload>

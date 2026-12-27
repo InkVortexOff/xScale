@@ -1,0 +1,14 @@
+target/
+build/
+*.jar
+*.zip
+*.log
+*.db
+*.db-journal
+logs/
+cache/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+*.pid

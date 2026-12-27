@@ -1,0 +1,19 @@
+size-limits:
+  - permission: "xscale.limit.god"
+    max: 1000.0
+  - permission: "xscale.limit.admin"
+    max: 50.0
+  - permission: "xscale.limit.vip"
+    max: 5.0
+  - permission: "xscale.limit.default"
+    max: 2.0
+
+messages:
+  only-players: "&c&l[xScale] &cЭту команду может использовать только игрок!"
+  usage: "&c&l[xScale] &eИспользование: &7/scale <значение / reload>"
+  invalid-number: "&c&l[xScale] &cОшибка: Введите корректное число (например, 1.5)."
+  out-of-bounds: "&c&l[xScale] &cОшибка: Ваш лимит позволяет установить размер от 0.1 до %max%!"
+  attribute-error: "&c&l[xScale] &cНе удалось изменить размер. Атрибут недоступен."
+  success: "&a&l[xScale] &aВаш размер успешно изменен на: &e%scale%"
+  no-permission: "&c&l[xScale] &cУ вас нет прав на выполнение этой команды!"
+  reload-success: "&a&l[xScale] &aКонфигурация плагина успешно перезагружена!"
